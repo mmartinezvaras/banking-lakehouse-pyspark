@@ -5,6 +5,8 @@
 **Dirty bank files in, trustworthy tables out, and card fraud caught with window functions.**
 Bronze → Silver → Gold on Delta Lake, with MERGE, time travel, a quarantine for bad rows and a measured comparison of fraud rules.
 
+**[▶ Open the live demo](https://fraude-lakehouse-marcos.streamlit.app/)** · 13 of 13 attacks caught · 99.9% of fraud money stopped (vs 4 of 13 for a naive rule)
+
 [![CI](https://github.com/mmartinezvaras/banking-lakehouse-pyspark/actions/workflows/ci.yml/badge.svg)](https://github.com/mmartinezvaras/banking-lakehouse-pyspark/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-4.1-E25A1C?logo=apachespark&logoColor=white)
